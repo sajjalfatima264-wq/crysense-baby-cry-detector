@@ -4,7 +4,7 @@ A digital signal processing system that tells a baby's cry apart from everyday h
  
 Built as the lab project for a **Digital Signal Processing** course, following eight methodology steps from signal analysis to a working detector.
  
-**Author:** Sajjal Fatima (BSCE23042)
+**Author:** Sajjal Fatima 
  
 ![Detector output: a cry clip flagged in red, a vacuum cleaner never flagged](results/figures/step8_detection_output.png)
  
