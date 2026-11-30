@@ -1,0 +1,9 @@
+{
+  "f_low": 450.0,
+  "f_high": 4600.0,
+  "fs_target": 16000,
+  "cry_f99_hz": 7751.953125,
+  "min_fs_for_99pct_hz": 15503.90625,
+  "fs_target_ok": true,
+  "note": "Suggestion = central 90% of mean cry energy. Verify with the spectra, then optionally override in config.FILTER_BAND_OVERRIDE."
+}

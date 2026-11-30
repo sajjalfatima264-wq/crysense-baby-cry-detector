@@ -1,0 +1,3 @@
+M,new_fs,new_nyquist,orig_energy_above_new_nyquist_pct,inband_energy_excess_naive_vs_antialiased_pct
+4,11025.0,5512.5,0.27492297,0.087366305
+10,4410.0,2205.0,2.555772,2.283961
